@@ -41,7 +41,7 @@ fig_cat.update_yaxes(showgrid=False)
 st.plotly_chart(fig_cat, use_container_width=True)
 
 
-st.markdown("---")
+st.markdown("----")
 
 # --- Chapter 2: Gender Dynamics Over Time ---
 st.header("👥 Chapter 2: Gender Dynamics")
@@ -175,4 +175,4 @@ The Nobel Prize remains one of the most prestigious honors in the world.
 I hope this dashboard offered you a compelling glimpse into the history and data behind the prize.
 
 _“For the greatest benefit to humankind.”_ – Alfred Nobel
-""")
+""") 
